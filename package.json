@@ -6,8 +6,8 @@
   "scripts": {
     "tsc": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "tsc && node build/app.js",
-    "dev": "ts-node-dev --files src/app.ts"
+    "start": "node init && tsc && node build/app.js",
+    "dev": "node init && ts-node-dev --files src/app.ts"
   },
   "author": "Cristhian Guadalupe",
   "license": "ISC",
